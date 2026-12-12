@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "LINK_FILE_EXE_SE_THAY_SAU", "permanent": false }
+  ]
+}
